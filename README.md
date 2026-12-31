@@ -30,7 +30,7 @@ Seven plain-language checklists (88 checkpoints total), one per major certificat
 Two more videos cover decisions that cut across several of these checklists: [does a change
 to DO-178B software force DO-178C?](https://www.youtube.com/watch?v=vh4yNkS8FYA) (5:50) and
 [reusing DO-178B software unchanged, against AC 20-115D](https://www.youtube.com/watch?v=ET8650dXtHw)
-(4:47). All of them sit in one playlist — [**Airborne Software: Getting
+(4:47). Most of the videos on this page are also in one playlist — [**Airborne Software: Getting
 Started**](https://www.youtube.com/playlist?list=PLFzqY4Z-8cko) — on the
 [AeroCert YouTube channel](https://www.youtube.com/@AeroCertOrg).
 
@@ -73,8 +73,8 @@ available from AeroCert: contact [support@aerocert.org](mailto:support@aerocert.
 ## Contributing & inquiries
 
 Corrections, clarifications, and suggestions are welcome — open an issue or a pull
-request. For certification questions, the master checklists, or engagement inquiries,
-contact **support@aerocert.org** — and follow us on [LinkedIn](https://www.linkedin.com/company/133357306/) to hear when new material lands.
+request. For certification questions, the comprehensive review checklists, or engagement
+inquiries, contact **support@aerocert.org** — and follow us on [LinkedIn](https://www.linkedin.com/company/133357306/) to hear when new material lands.
 
 Nothing in this library is applicant-confidential or company-specific, and it does not
 reproduce copyrighted RTCA text — regulatory anchors are cited at the section level only.
@@ -86,8 +86,8 @@ compliance.
 AeroCert Institute is a federally recognized 501(c)(3) nonprofit organization. This
 library is free, and it stays free — no gate, no signup, CC BY 4.0.
 
-If it saved you time and you'd like to help keep material like it being written and
-maintained, you can [donate to AeroCert](https://www.aerocert.org/donate/). Donations fund
+If it saved you time and you'd like to help AeroCert write and maintain more free guides
+like this, you can [donate to AeroCert](https://www.aerocert.org/donate/). Donations fund
 the mission: plain-language aviation safety education, published in the open. They are
 voluntary gifts — they don't buy, unlock, or entitle anyone to anything.
 
